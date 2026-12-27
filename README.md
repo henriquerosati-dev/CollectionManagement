@@ -66,7 +66,7 @@ LocalStorage API (persistência local no navegador)
 
 🚀 Como Usar
 
-Online: Acesse via GitHub Pages (https://seu-usuario.github.io/CollectionManagement/).
+Online: Acesse via GitHub Pages ((https://henriquerosati-dev.github.io/CollectionManagement/).
 
 Local: Baixe o arquivo index.html e abra diretamente em qualquer navegador moderno.
 
